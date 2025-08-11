@@ -1,0 +1,46 @@
+{
+    "id": "anime",
+    "title": {
+        "en": "Anime Eye Tracking",
+        "jp": "アニメ視線追跡"
+    },
+    "story": {
+        "en": "Webcam-based eye tracking for anime characters",
+        "jp": "ウェブカメラでアニメキャラクターの視線を制御"
+    },
+    "image": {
+        "src": "images/demo_blush.gif",
+        "alt": "Anime Eye Tracking Demo"
+    },
+    "details": {
+        "en": {
+            "title": "Technical Highlights",
+            "points": [
+                "Real-time eye tracking using webcam",
+                "400+ GitHub stars and growing",
+                "Open source and community-driven",
+                "Low latency implementation (< 50ms)"
+            ]
+        },
+        "jp": {
+            "title": "技術的な特徴",
+            "points": [
+                "ウェブカメラを使用したリアルタイム視線追跡",
+                "400以上のGitHubスターを獲得",
+                "オープンソースでコミュニティ主導",
+                "低遅延実装（50ミリ秒未満）"
+            ]
+        }
+    },
+    "links": {
+        "github": "https://github.com/Aditya-Khadilkar/Face-tracking-with-Anime-characters?tab=readme-ov-file",
+        "featured": "https://analyticsindiamag.com/ai-trends/top-7-anime-based-open-source-projects/",
+        "demo": "https://www.instagram.com/reel/CQEl16ujLqK/?igsh=MWduemgxbnFlYWpxMA=="
+    },
+    "stats": {
+        "GitHub Stars": "400+",
+        "forks": "60+"
+        
+    }
+} 
+

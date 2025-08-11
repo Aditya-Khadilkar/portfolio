@@ -1,0 +1,44 @@
+{
+    "id": "music",
+    "title": {
+        "en": "AI Music Synthesis",
+        "jp": "AI音楽生成"
+    },
+    "story": {
+        "en": "Sub-second CPU generation",
+        "jp": "CPUで高速音楽生成を実現"
+    },
+    "image": {
+        "src": "images/music.jpeg",
+        "alt": "AI Music Synthesis Interface"
+    },
+    "details": {
+        "en": {
+            "title": "Technical Innovation",
+            "points": [
+                "Sub-second music generation on CPU",
+                "Real-time style transfer and remixing",
+                "Low resource requirements (works on mobile)",
+                "Only one song required to generate a new song"
+            ]
+        },
+        "jp": {
+            "title": "技術革新",
+            "points": [
+                "CPUでの1秒未満の音楽生成",
+                "リアルタイムスタイル転送とリミックス",
+                "低リソース要件（モバイルでも動作）",
+                "1つの曲を入力するだけで新しい曲を生成"
+            ]
+        }
+    },
+    "links": {
+        "github": "https://github.com/Aditya-Khadilkar/Music-Synth?tab=readme-ov-file",
+        "demo": "https://soundcloud.com/aditya-khadilkar/sets/paths?si=ea2c884fd76540b9abf7e9e843f52dc8"
+    },
+    "stats": {
+        "Generation Time": "< 1s",
+        "Model Size": "50MB",
+        "Supported Genres": "10+"
+    }
+} 

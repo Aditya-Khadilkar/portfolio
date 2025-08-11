@@ -1,0 +1,42 @@
+{
+    "id": "mightybot",
+    "title": {
+        "en": "MightyBot - Autonomous Sales AI",
+        "jp": "MightyBot - 自律営業AI"
+    },
+    "story": {
+        "en": "At MightyBot, I worked as an AI engineer and product manager, building autonomous AI agents to streamline sales workflows. I designed tools that handled client research, proposals, email follow-ups, and CRM updates. Several of the features were industry firsts and became widely adopted by enterprise users shortly after release.",
+        "jp": "MightyBotでは、AIエンジニア兼プロダクトマネージャーとして、営業プロセスを自動化するAIエージェントを開発しました。顧客リサーチ、提案書の作成、メール送信、CRMの管理まで行うツールを設計し、業界初の機能も実装しました。これらの機能は多くの企業ユーザーに好評で、導入直後から活用されました。"
+    },
+    "image": {
+        "src": "images/mightybot.png",
+        "alt": "MightyBot AI Platform"
+    },
+    "details": {
+        "en": {
+            "title": "Autopilots built",
+            "points": [
+                "Research customers, get refreshers and latest news about them before meetings",
+                "Update CRM, send follow-up emails, and more",
+                "Automatically make proposals, forecasts, and find solutions"
+            ]
+        },
+        "jp": {
+            "title": "技術詳細",
+            "points": [
+                "顧客調査、会議前のリフレッシュ、最新情報の取得",
+                "CRMの更新、フォローアップメールの送信、その他のタスクの自動化",
+                "提案書、予測、ソリューションの自動生成"
+            ]
+        }
+    },
+    "links": {
+        "website": "https://www.mightybot.ai/",
+        "blog": "https://www.mightybot.ai/blog/the-mightybot-journey-a-year-of-continuous-innovation"
+    },
+    "stats": {
+        "users": "50+",
+        "automation": "85%",
+        "time saved": "40hrs/week"
+    }
+} 

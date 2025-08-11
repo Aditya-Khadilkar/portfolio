@@ -1,0 +1,45 @@
+{
+    "id": "chai",
+    "title": {
+        "en": "Chai Research",
+        "jp": "チャイリサーチ"
+    },
+    "story": {
+        "en": "At Chai Research, I interned as an NLP engineer, building conversational AI characters. My chatbots significantly boosted user engagement and ranked among the platform’s top performers. I focused on designing anime-inspired personas that created emotionally engaging user experiences.",
+        "jp": "Chai Researchでは、NLPエンジニアのインターンとして、会話型AIキャラクターの設計と実装を担当しました。私の作成したチャットボットは、ユーザー数の大幅な増加に貢献し、プラットフォーム内でトップの人気を獲得しました。特にアニメ風キャラクターによる対話設計に強みがあります。"
+    },
+    "image": {
+        "src": "images/chai.jpeg",
+        "alt": "Chai Research"
+    },
+    "details": {
+        "en": {
+            "title": "Key Achievements",
+            "points": [
+                "Grew from 5,000 to 8M daily users ",
+                "Developed psychology-based AI personality system",
+                "Developed the highest performing chatbots on the app, claiming inapp rank 1",
+                "First to introduce voice notes & images to the app"
+            ]
+        },
+        "jp": {
+            "title": "主要な成果",
+            "points": [
+                "5,000人から800万人のユーザーに成長",
+                "心理学ベースのAIパーソナリティシステムを開発",
+                "アプリ内で最高のチャットボットを開発し、ランキング1位を獲得",
+                "最初に音声ノートと画像をアプリに導入"
+            ]
+        }
+    },
+    "links": {
+        "demo": "https://chai-research.com",
+        "iOS": "https://apps.apple.com/us/app/chai-social-ai-platform-chat/id1544750895",
+        "Android": "https://play.google.com/store/apps/details?id=com.Beauchamp.Messenger.external"
+    },
+    "stats": {
+        "Daily Users": "8M+",
+        "Growth Rate": "1,600x",
+        "Messages per conversation": "36"
+    }
+} 

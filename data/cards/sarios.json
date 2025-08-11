@@ -1,0 +1,41 @@
+{
+    "id": "sarios",
+    "title": {
+        "en": "Datachamps",
+        "jp": "データチャンプ"
+    },
+    "story": {
+        "en": "Principal AI Engineer at Datachamps (SaaS)",
+        "jp": "データチャンプスのプリンシパルAIエンジニア"
+    },
+    "image": {
+        "src": "images/datachamps.png",
+        "alt": "Datachamps"
+    },
+    "details": {
+        "en": {
+            "title": "Work",
+            "points": [
+                "Principal AI Engineer",
+                "AI copilot for data analysis",
+                "Natural language quesitons to graphs, tables, complex formulas, and more",
+                "Built AI and backend"
+            ]
+        },
+        "jp": {
+            "title": "プラットフォーム機能",
+            "points": [
+                "「主席AIエンジニア」",
+                "「データ分析のためのAIコパイロット」",
+                "「AIと対話しながらグラフや表を作成し、複雑な数式を適用する」",
+                "「AIとバックエンドを構築しました」"
+            ]
+        }
+    },
+    "links": {
+        "product": "https://datachamps.ai/askchamp/"
+    },
+    "stats": {
+        "users": "10+"
+    }
+} 

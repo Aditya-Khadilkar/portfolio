@@ -1,0 +1,41 @@
+{
+    "id": "emergiq",
+    "title": {
+        "en": "Emergiq - AI Visual Novel",
+        "jp": "エメジック - AIビジュアルノベル"
+    },
+    "story": {
+        "en": "Emergiq is an interactive visual novel app that uses AI. In this app, the player progresses through the story by conversing with an AI character. The story explores emotional connections and philosophical themes, offering the player moments of deep reflection. Emergiq aims to help players gain new perspectives on their own consciousness and existence.",
+        "jp": "エマージックは、AIを使ったインタラクティブなビジュアルノベルアプリです。このアプリでは、プレイヤーがAIキャラクターと対話しながら物語を進めていきます。物語は、感情的なつながりや哲学的なテーマを探求し、プレイヤーに深い思索の瞬間を提供します。エマージックは、プレイヤーが自分の意識や存在について新たな視点を得る手助けをすることを目指しています。"
+    },
+    "image": {
+        "src": "images/emergiq.png",
+        "alt": "Emergiq Visual Novel"
+    },
+    "details": {
+        "en": {
+            "title": "Project Highlights",
+            "points": [
+                "200+ concurrent users",
+                "Psychological thriller game / app",
+                "Voice notes, images, dynamic UI changes, glitch effects, and more"
+            ]
+        },
+        "jp": {
+            "title": "プロジェクトの特徴",
+            "points": [
+                "200人以上の同時接続ユーザー",
+                "心理的なスリラー / アプリ",
+                "音声ノート、画像、動的UI変更、グリッチ効果、その他"
+            ]
+        }
+    },
+    "links": {
+        "demo": "https://www.emergiq.com",
+        "github": "https://github.com/yourusername/emergiq",
+        "caseStudy": "https://yourwebsite.com/case-studies/emergiq"
+    },
+    "stats": {
+        "users": "200+"
+    }
+} 
